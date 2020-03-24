@@ -7,6 +7,7 @@
 * Kimchi Grill
 * [Little Cupcake Bakeshop](https://littlecupcakebakeshop.com) ([Instagram](https://www.instagram.com/littlecupcakebakeshop/))
 * [Maya Taqueria](https://www.mayataqueria.com) ([Instagram](https://www.instagram.com/mayataqueria/))
+* Milk Bar
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Tom’s Diner
 * Van Leeuwen
