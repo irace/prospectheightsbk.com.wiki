@@ -2,6 +2,7 @@
 
 * [Antonio’s Pizza](https://www.antoniosbrooklyn.com) ([Instagram](https://www.instagram.com/antonios_pizza_/)) ([Seamless](https://www.seamless.com/menu/antonios-pizzeria--restaurant-318-flatbush-ave-brooklyn/66813))
 * Born Thai
+* Gen Sushi
 * Homeslice Pizza
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
 * Kimchi Grill
