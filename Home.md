@@ -1,7 +1,9 @@
 ## Places to potentially add
 
 * [Antonio’s Pizza](https://www.antoniosbrooklyn.com) ([Instagram](https://www.instagram.com/antonios_pizza_/)) ([Seamless](https://www.seamless.com/menu/antonios-pizzeria--restaurant-318-flatbush-ave-brooklyn/66813))
-* Born Thai
+* Bergen Bagels ([DoorDash](https://www.doordash.com/store/bergen-bagels-brooklyn-312992/en-US))
+* Born Thai ([DoorDash](https://www.doordash.com/store/born-thai-brooklyn-28507/en-US))
+* Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
 * Gen Sushi
 * Homeslice Pizza
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
