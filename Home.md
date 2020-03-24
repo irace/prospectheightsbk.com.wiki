@@ -10,5 +10,7 @@
 * Milk Bar
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Tom’s Diner
+* Unnameable Books
 * Van Leeuwen
+* Washington Avenue Cafe ([Seamless](https://www.seamless.com/.../washington-avenue.../900005))
 * Zaytoons
