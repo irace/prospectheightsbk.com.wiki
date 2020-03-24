@@ -1,5 +1,3 @@
-Welcome to the prospectheightsbk.com wiki!
-
 ## Places to potentially add
 
 * [Antonio’s Pizza](https://www.antoniosbrooklyn.com) ([Instagram](https://www.instagram.com/antonios_pizza_/)) ([Seamless](https://www.seamless.com/menu/antonios-pizzeria--restaurant-318-flatbush-ave-brooklyn/66813))
