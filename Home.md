@@ -4,7 +4,6 @@
 * Bergen Bagels ([DoorDash](https://www.doordash.com/store/bergen-bagels-brooklyn-312992/en-US))
 * Born Thai ([DoorDash](https://www.doordash.com/store/born-thai-brooklyn-28507/en-US))
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
-* Geido
 * Homeslice Pizza
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
 * Kimchi Grill
@@ -13,6 +12,5 @@
 * Milk Bar
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Unnameable Books
-* Van Leeuwen
 * Washington Avenue Cafe ([Seamless](https://www.seamless.com/.../washington-avenue.../900005))
 * Zaytoons
