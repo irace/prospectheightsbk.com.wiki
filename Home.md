@@ -4,6 +4,7 @@
 * Bergen Bagels ([DoorDash](https://www.doordash.com/store/bergen-bagels-brooklyn-312992/en-US))
 * Born Thai ([DoorDash](https://www.doordash.com/store/born-thai-brooklyn-28507/en-US))
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
+* Geido
 * Homeslice Pizza
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
 * Kimchi Grill
