@@ -7,7 +7,6 @@
 * Black Iron Burger: (929) 419-6888
 * Brooklyn Crepe: 718) 638-1023
 * Burrito Bar: 718) 230-8646
-* Chick Fil-A: (917) 810-0455
 * Chick P: (718) 783-1525
 * Citiva
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
@@ -26,9 +25,7 @@
 * Mei Chi Liquors
 * Milk Bar
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
-* Oxalis (https://www.gofundme.com/f/oxalis-employee-relief-fund)
 * Patsy’s:  (718) 622-2268
-* Shack Shack: (347) 442-7721
 * Sugar Cane: (718) 230-3954
 * Sunshine & Co. (https://www.gofundme.com/f/sunshine-co-staff)
 * Union Market
