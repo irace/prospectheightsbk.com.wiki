@@ -1,7 +1,6 @@
 ## Places to add (after confirming that they’re open)
 
 * [Antonio’s Pizza](https://www.antoniosbrooklyn.com) ([Instagram](https://www.instagram.com/antonios_pizza_/)) ([Seamless](https://www.seamless.com/menu/antonios-pizzeria--restaurant-318-flatbush-ave-brooklyn/66813)) - (718) 398-2300
-* Bergen Bagels ([DoorDash](https://www.doordash.com/store/bergen-bagels-brooklyn-312992/en-US)) - (718) 789-6400
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
 * Black Iron Burger: (929) 419-6888
