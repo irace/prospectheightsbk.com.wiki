@@ -16,8 +16,8 @@
 * El Paso: (347) 305-3600
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
-* Homeslice Pizza
-Kushluskat: (347) 799-1972
+* [Homeslice Pizza](https://www.brooklynshomeslicepizza.com/)
+* Kushluskat: (347) 799-1972
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
 * Kimchi Grill
 * [Little Cupcake Bakeshop](https://littlecupcakebakeshop.com) ([Instagram](https://www.instagram.com/littlecupcakebakeshop/))
