@@ -9,7 +9,6 @@
 * Burrito Bar: 718) 230-8646
 * Chick Fil-A: (917) 810-0455
 * Chick P: (718) 783-1525
-* Ciao, Gloria: (https://www.gofundme.com/f/ciao-gloria-employee-fund)
 * Citiva
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
 * Dickie’s BBQ:  (347) 889-5400
