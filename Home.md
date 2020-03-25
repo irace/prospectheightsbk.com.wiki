@@ -24,6 +24,7 @@
 * [Maya Taqueria](https://www.mayataqueria.com) ([Instagram](https://www.instagram.com/mayataqueria/))
 * Mei Chi Liquors
 * Milk Bar
+* Natural Blend (https://instagram.com/naturalblend)
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Patsy’s:  (718) 622-2268
 * Sugar Cane: (718) 230-3954
