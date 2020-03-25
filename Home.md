@@ -6,7 +6,6 @@
 * Best Quick Deli: (347) 763-2088
 * Black Iron Burger: (929) 419-6888
 * Brooklyn Crepe: 718) 638-1023
-* Burrito Bar: 718) 230-8646
 * Chick P: (718) 783-1525
 * Citiva
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
@@ -23,7 +22,6 @@
 * [Maya Taqueria](https://www.mayataqueria.com) ([Instagram](https://www.instagram.com/mayataqueria/))
 * Mei Chi Liquors
 * Natural Blend (https://instagram.com/naturalblend)
-* [Ogliastro](http://ogliastropizza.com)
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Patsy’s:  (718) 622-2268
 * Sugar Cane: (718) 230-3954
