@@ -9,7 +9,6 @@
 * Brooklyn Crepe: 718) 638-1023
 * Chick P: (718) 783-1525
 * Citiva
-* Companion/Shaka Shaka Tiki
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
 * Dickie’s BBQ:  (347) 889-5400
 * El Gran Castillo: (718) 622-8700
