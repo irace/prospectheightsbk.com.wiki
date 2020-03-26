@@ -16,7 +16,6 @@
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
 * [Homeslice Pizza](https://www.brooklynshomeslicepizza.com/)
-* Kushluskat: (347) 799-1972
 * [Joyce Bakeshop](http://www.joycebakeshop.com) ([Instagram](https://www.instagram.com/joycebakeshop/))
 * Kimchi Grill (Pick-up/delivery orders, directly from kimchigrill.com)
 * LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
