@@ -19,7 +19,6 @@
 * Kimchi Grill (Pick-up/delivery orders, directly from kimchigrill.com)
 * LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
 * The Market Place: (718) 783-3300
-* [Maya Taqueria](https://www.mayataqueria.com) ([Instagram](https://www.instagram.com/mayataqueria/)) (11 a.m.– Midnight, (732) 535-2717, www.mayataqueria.com)
 * Mei Chi Liquors
 * Natural Blend (https://instagram.com/naturalblend)
 * Patsy’s:  (718) 622-2268
