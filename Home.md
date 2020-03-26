@@ -22,7 +22,6 @@
 * The Market Place: (718) 783-3300
 * [Maya Taqueria](https://www.mayataqueria.com) ([Instagram](https://www.instagram.com/mayataqueria/)) (11 a.m.– Midnight, (732) 535-2717, www.mayataqueria.com)
 * Mei Chi Liquors
-* Mermaid's Garden - [Gift cards and Fish Share](https://www.mermaidsgardennyc.com/)
 * Natural Blend (https://instagram.com/naturalblend)
 * [Olde Brooklyn Bagel Shoppe](http://www.oldebrooklynbagelshop.com) ([Instagram](https://www.instagram.com/oldebkbagels/))
 * Patsy’s:  (718) 622-2268
