@@ -21,6 +21,7 @@
 * The Market Place: (718) 783-3300
 * Mei Chi Liquors
 * Natural Blend (https://instagram.com/naturalblend)
+* Nurish (https://www.seamless.com/menu/nurish-637-washington-ave-brooklyn/1540554)
 * Patsy’s:  (718) 622-2268
 * Sugar Cane: (718) 230-3954
 * Sunshine & Co. (https://www.gofundme.com/f/sunshine-co-staff)
