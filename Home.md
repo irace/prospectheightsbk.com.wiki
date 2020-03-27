@@ -5,6 +5,7 @@
 * The Bakery on Bergen - Pick-up/delivery
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
+* Bilt Bar - https://www.gofundme.com/f/bilt-bar-bartenders-relief-fund
 * Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery ordersÂ Venmo directly @Alex-Savoie
 * Brooklyn Crepe: 718) 638-1023
 * Chick P: (718) 783-1525
