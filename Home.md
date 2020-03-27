@@ -30,6 +30,8 @@
 * Washington Avenue Cafe ([Seamless](https://www.seamless.com/.../washington-avenue.../900005))
 * World Famous Deli: (718) 622-5111
 
+Look for gift card links here: https://giveandgetlocal.com/?address=11238
+
 ### Retail
 
 * Bak2Basics Nail Spa
