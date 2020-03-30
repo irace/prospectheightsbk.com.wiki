@@ -4,11 +4,11 @@
 * The Bakery on Bergen - Pick-up/delivery
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
-* Bilt Bar - https://www.gofundme.com/f/bilt-bar-bartenders-relief-fund
-* Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery ordersÂ Venmo directly @Alex-Savoie
+* Bilt Bar [GoFundMe](https://www.gofundme.com/f/bilt-bar-bartenders-relief-fund)
+* Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery orders. Venmo directly @Alex-Savoie
 * Chick P: (718) 783-1525
 * Citiva
-* Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
+* Dao Palate [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
 * Dickie’s BBQ:  (347) 889-5400
 * El Gran Castillo: (718) 622-8700
 * El Paso: (347) 305-3600
@@ -43,4 +43,3 @@ Look for gift card links here: https://giveandgetlocal.com/?address=11238
 * O.N.A. - [Online store and Gift cards](https://onanyc.com/)
 * Prospect Heights Yoga- [Class packages](https://prospectheightsyoga.com/)
 * Shambhala Yoga & Dance - [Class packs and online classes](https://shambhalayogadance.com/)
-* Unnameable Books
