@@ -8,13 +8,13 @@
 * Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery orders. Venmo directly @Alex-Savoie
 * Chick P: (718) 783-1525
 * Citiva
-* Dao Palate [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
+* [Dao Palate](http://daopalate.com): [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
 * Dickie’s BBQ:  (347) 889-5400
-* El Gran Castillo: (718) 622-8700
+* [El Gran Castillo](https://www.elgrancastillo.com): (718) 622-8700
 * El Paso: (347) 305-3600
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
-* Kimchi Grill (Pick-up/delivery orders, directly from kimchigrill.com)
+* [Kimchi Grill](https://www.kimchigrill.com): [Instagram](https://www.instagram.com/kimchigrill/), [ChowNow](https://direct.chownow.com/order/11256/locations/15554)
 * LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
 * The Market Place: (718) 783-3300
 * Mei Chi Liquors
