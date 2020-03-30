@@ -14,7 +14,6 @@
 * El Paso: (347) 305-3600
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
-* [Homeslice Pizza](https://www.brooklynshomeslicepizza.com/)
 * Kimchi Grill (Pick-up/delivery orders, directly from kimchigrill.com)
 * LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
 * The Market Place: (718) 783-3300
