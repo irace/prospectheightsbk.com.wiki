@@ -1,13 +1,11 @@
 ## Places to add (after confirming that they’re open)
 
-* [Antonio’s Pizza](https://www.antoniosbrooklyn.com) ([Instagram](https://www.instagram.com/antonios_pizza_/)) ([Seamless](https://www.seamless.com/menu/antonios-pizzeria--restaurant-318-flatbush-ave-brooklyn/66813)) - (718) 398-2300
 * Art Cafe + Bar
 * The Bakery on Bergen - Pick-up/delivery
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
 * Bilt Bar - https://www.gofundme.com/f/bilt-bar-bartenders-relief-fund
 * Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery ordersÂ Venmo directly @Alex-Savoie
-* Brooklyn Crepe: 718) 638-1023
 * Chick P: (718) 783-1525
 * Citiva
 * Dao Palate ([DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US))
@@ -28,7 +26,6 @@
 * Sunshine & Co. (https://www.gofundme.com/f/sunshine-co-staff)
 * Udom Thai (Sun – Thur: 11 a.m.–10:30 p.m., Fri–Sat: 11 a.m.–11:30 p.m., (718) 622-8424, www.udomthai.com)
 * Union Market
-* Washington Avenue Cafe ([Seamless](https://www.seamless.com/.../washington-avenue.../900005))
 * World Famous Deli: (718) 622-5111
 
 Look for gift card links here: https://giveandgetlocal.com/?address=11238
