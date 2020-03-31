@@ -43,3 +43,7 @@ Look for gift card links here: https://giveandgetlocal.com/?address=11238
 * O.N.A. - [Online store and Gift cards](https://onanyc.com/)
 * Prospect Heights Yoga- [Class packages](https://prospectheightsyoga.com/)
 * Shambhala Yoga & Dance - [Class packs and online classes](https://shambhalayogadance.com/)
+
+### Individuals
+
+* Adriana Bateh Yoga - Virtual Private and Group Yoga Lessons / Adrianabateh@gmail.com / IG: @shwizzlestix / Weekly group virtual class Tuesdays at 7 pm / I live on vanderbilt & Dean and teach at studios in the neighborhood.
