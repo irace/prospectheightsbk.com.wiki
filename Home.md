@@ -4,8 +4,6 @@
 * The Bakery on Bergen - Pick-up/delivery
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
-* Bilt Bar [GoFundMe](https://www.gofundme.com/f/bilt-bar-bartenders-relief-fund)
-* Branded Cattle Saloon - [Gift cards, merchandise](https://www.brandedsaloon.com/home), and pick-up/delivery orders. Venmo directly @Alex-Savoie
 * Chick P: (718) 783-1525
 * Citiva
 * [Dao Palate](http://daopalate.com): [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
@@ -14,15 +12,11 @@
 * El Paso: (347) 305-3600
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
-* [Kimchi Grill](https://www.kimchigrill.com): [Instagram](https://www.instagram.com/kimchigrill/), [ChowNow](https://direct.chownow.com/order/11256/locations/15554)
 * LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
 * The Market Place: (718) 783-3300
 * Mei Chi Liquors
 * Natural Blend: [Instagram](https://instagram.com/naturalblend)
-* Nurish: [Seamless](https://www.seamless.com/menu/nurish-637-washington-ave-brooklyn/1540554)
-* Patsy’s: (718) 622-2268
 * Sugar Cane: (718) 230-3954
-* Sunshine & Co.: [GoFundMe](https://www.gofundme.com/f/sunshine-co-staff)
 * Udom Thai: Sun – Thur: 11 a.m.–10:30 p.m., Fri–Sat: 11 a.m.–11:30 p.m., (718) 622-8424, www.udomthai.com
 * Union Market
 * World Famous Deli: (718) 622-5111
