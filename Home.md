@@ -17,7 +17,6 @@
 * Mei Chi Liquors
 * Natural Blend: [Instagram](https://instagram.com/naturalblend)
 * Sugar Cane: (718) 230-3954
-* Udom Thai: Sun – Thur: 11 a.m.–10:30 p.m., Fri–Sat: 11 a.m.–11:30 p.m., (718) 622-8424, www.udomthai.com
 * Union Market
 * World Famous Deli: (718) 622-5111
 
