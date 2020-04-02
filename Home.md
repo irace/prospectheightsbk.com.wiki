@@ -4,7 +4,6 @@
 * The Bakery on Bergen - Pick-up/delivery
 * Bergen Pizza: (718) 636-4863
 * Best Quick Deli: (347) 763-2088
-* Chick P: (718) 783-1525
 * Citiva
 * [Dao Palate](http://daopalate.com): [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
 * Dickie’s BBQ:  (347) 889-5400
