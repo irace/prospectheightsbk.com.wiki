@@ -22,7 +22,7 @@ Look for gift card links here: https://giveandgetlocal.com/?address=11238
 * Gerry’s Liquor
 * Good Life BK [Gift cards](https://squareup.com/gift/7KXDXZNGPFS9R/order)
 * Gureje Inc [Sales](http://gureje.com/)
-* Love is Juniper / Spirit Shop - [Online classes, class packages, and gift cards](https://www.loveisjuniper.com/)
+* Love is Juniper / Spirit Shop - [Online classes, class packages, and gift cards](https://www.loveisjuniper.com/) / but offering livestream yoga classes  daily!
 * Mei Chi Liquors
 * Monicas hair salon
 * New York Jukebox Rental -  Deposits accepted for sharply reduced-rate party rental vouchers, with custom record selection from our collection of thousands.Â  Delivery included. Contact <swords@nyjuke.com>
