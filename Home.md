@@ -7,7 +7,6 @@
 * Citiva
 * [Dao Palate](http://daopalate.com): [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
 * Dickie’s BBQ:  (347) 889-5400
-* [El Gran Castillo](https://www.elgrancastillo.com): (718) 622-8700
 * El Paso: (347) 305-3600, [Seamless](https://www.seamless.com/menu/el-paso-mexican-grill-1610-newkirk-ave-brooklyn/285249)
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
