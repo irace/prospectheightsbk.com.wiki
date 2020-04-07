@@ -6,15 +6,10 @@
 * Best Quick Deli: (347) 763-2088
 * Citiva
 * [Dao Palate](http://daopalate.com): [DoorDash](https://www.doordash.com/store/dao-palate-brooklyn-28829/en-US)
-* Dickie’s BBQ:  (347) 889-5400
 * El Paso: (347) 305-3600, [Seamless](https://www.seamless.com/menu/el-paso-mexican-grill-1610-newkirk-ave-brooklyn/285249)
-* Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
 * The Market Place: (718) 783-3300
-* Mei Chi Liquors
 * Natural Blend: [Instagram](https://instagram.com/naturalblend)
-* Sugar Cane: (718) 230-3954
-* Union Market
 * World Famous Deli: (718) 622-5111
 
 Look for gift card links here: https://giveandgetlocal.com/?address=11238
@@ -24,9 +19,11 @@ Look for gift card links here: https://giveandgetlocal.com/?address=11238
 * Bak2Basics Nail Spa
 * Bitter and Esters
 * House of Hair
+* Gerry’s Liquor
 * Good Life BK [Gift cards](https://squareup.com/gift/7KXDXZNGPFS9R/order)
 * Gureje Inc [Sales](http://gureje.com/)
 * Love is Juniper / Spirit Shop - [Online classes, class packages, and gift cards](https://www.loveisjuniper.com/)
+* Mei Chi Liquors
 * Monicas hair salon
 * New York Jukebox Rental -  Deposits accepted for sharply reduced-rate party rental vouchers, with custom record selection from our collection of thousands.Â  Delivery included. Contact <swords@nyjuke.com>
 * Ode to Babel [Gift cards](https://squareup.com/gift/29FQSGAY4PHSG/order)**
@@ -34,6 +31,7 @@ Look for gift card links here: https://giveandgetlocal.com/?address=11238
 * Primo Uniform Service's, Inc: We are a local commercial uniform supply, towel supply service. www.Primouniform.com 718-230-9300 Dean Street & Vanderbilt Ave. We are open and servicing local businesses, Healthcare providers with clean uniforms, towels and entrance mats.
 * Prospect Heights Yoga- [Class packages](https://prospectheightsyoga.com/)
 * Shambhala Yoga & Dance - [Class packs and online classes](https://shambhalayogadance.com/)
+* Union Market
 
 ### Individuals
 
