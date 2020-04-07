@@ -10,7 +10,6 @@
 * El Paso: (347) 305-3600, [Seamless](https://www.seamless.com/menu/el-paso-mexican-grill-1610-newkirk-ave-brooklyn/285249)
 * Gerry’s Liquor
 * Gino’s Pizza: (718) 230-3932
-* LOOK by Plant Love House - [Gift cards](http://www.plantlovehouse.com/)
 * The Market Place: (718) 783-3300
 * Mei Chi Liquors
 * Natural Blend: [Instagram](https://instagram.com/naturalblend)
